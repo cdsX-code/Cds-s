@@ -1,0 +1,49 @@
+body {
+    background-color: #141414;
+
+    
+}
+
+h1 {
+color: red;
+font-family: "Bebas Neue";
+letter-spacing: 2.5px;
+
+}
+
+h2 {
+    color: white;
+    font-family: "QuickSand";
+    font-size: 35px;
+    align-items: center; 
+    text-align: center;
+    margin-top: 120px
+}
+
+.imagens {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    
+}
+
+.imagens img {
+    width: 150px;
+    border-radius: 5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+h3 {
+    display: flex;
+    color: #808080;
+    font-family: "Raleway";
+    font-size: 18px;
+    align-items: center;
+    text-align: center;
+}
+
+.nomes {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
